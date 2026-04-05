@@ -44,6 +44,8 @@
 }
 ```
 
+* The "dimension" field is used by the selected overlay system to know which planet you selected.
+
 
 
 
