@@ -1,6 +1,6 @@
 * **The .json files for the solar systems must be in:**  data/<your_addon>/solar_systems/<your_solar_system>.json.
 
-* The namespace <your_addon> and the name <your_solar_system> **must be the same as the ones specified in Ad Astra's own system**, inside the "planet" folder, in the <planet>.json file.
+* The namespace <your_addon> and the name <your_solar_system> **must be the same as the ones specified in Ad Astra's own system**, inside the "planets" folder, in the <planet>.json file.
 
 * **For registering planets and moons, use the system already included in base Ad Astra.** See their [wiki](https://ad-astra.terrarium.wiki/datapack.html) for documentation.
 
