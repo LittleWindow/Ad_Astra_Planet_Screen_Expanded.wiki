@@ -27,7 +27,7 @@
       "texture": "ad_astra:textures/environment/vicinus.png",     //Texture path of the planet.
       "size": 14,                    //Size of the planet.
       "distance": 13,                //Distance of the planet to the sun.
-      "time": 72.8,                  //Time in seconds the planet takes to make a full orbit around the sun.
+      "time": 72.8,                  //Time in seconds the planet takes to make a full orbit around the sun. If negative, will rotate counterclockwise.
       "circle_color": "#008080",     //Hexcode for the color of the orbiting circle.
       "extra_objects": [             //List of objects/moons orbiting the planet, can be left empty.
         {  
@@ -35,7 +35,7 @@
           "texture": "ad_astra:textures/environment/glacio.png",  //Texture of the moon.
           "size": 9,     //Size of the moon.
           "distance": 4,  //Distance of the moon to the planet.
-          "time": 5.46,   //Time in seconds the moon takes to make a full orbit around the planet.
+          "time": 5.46,   //Time in seconds the moon takes to make a full orbit around the planet. If negative, will rotate counterclockwise.
           "circle_color": "#008080"  //Hexcode for the color of the orbiting circle.
         }  
       ]  
