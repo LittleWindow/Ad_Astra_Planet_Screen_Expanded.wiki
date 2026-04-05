@@ -17,7 +17,7 @@
 
 ```json
 {  
-  "id": "ad_astra:proxima_centauri",  //The id of the system (must match the id of the system in the planets jsons).
+  "id": "ad_astra:proxima_centauri",  //The id of the system (must match the id of the system in the corresponding planets jsons).
   "sun_texture": "ad_astra:textures/environment/blue_sun.png",  //The texture of the object in the center/sun.
   "sun_size": 18,                     //The size of the sun.
   "sun_dimension": "",                      //Optional field, this is here if, for some reason, you have it.
