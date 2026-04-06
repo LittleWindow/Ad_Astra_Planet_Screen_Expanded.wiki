@@ -8,7 +8,7 @@
 
 * Guarantee that your .json is a valid .json!
 
-* Here is an example datapack that using this framework: [examples](https://github.com/LittleWindow/Ad_Astra_Planet_Screen_Expanded/tree/examples/examples)
+* Here is an example datapack that using this framework: [example](https://github.com/LittleWindow/Ad_Astra_Planet_Screen_Expanded/tree/examples/examples)
 
 
 ***
