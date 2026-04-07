@@ -8,6 +8,8 @@
 
 * Guarantee that your .json is a valid .json!
 
+* For testing new additions or modifications I recommend using Ad Astra's own command for calling the map: ``/adastra planets``
+
 * Here is an example datapack that using this framework: [example](https://github.com/LittleWindow/Ad_Astra_Planet_Screen_Expanded/tree/examples/examples)
 
 
