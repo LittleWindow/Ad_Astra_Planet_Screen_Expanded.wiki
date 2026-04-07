@@ -8,7 +8,7 @@
 
 * Guarantee that your .json is a valid .json!
 
-* For testing new additions or modifications I recommend using Ad Astra's own command for calling the map:
+* For testing new additions and/or modifications I recommend using Ad Astra's own command for calling the map:
 
  ``/adastra planets``
 
